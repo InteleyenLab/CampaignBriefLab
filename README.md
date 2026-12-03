@@ -11,7 +11,7 @@ Marketing, diseño y ventas suelen empezar una campaña con información incompl
 - `CampaignBrief`: modelo de dominio inmutable.
 - `toMarkdown()`: salida reutilizable en documentación.
 - `Main`: entrada CLI para probar el flujo sin infraestructura.
-- `index.html`: demo visual para revisión rápida.
+- Maven como sistema de compilación.
 
 ## Uso
 
